@@ -1,1 +1,1 @@
-print(f"Helo {2+2} World!!!")
+print(f"Helo Teacher!")
